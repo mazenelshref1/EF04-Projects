@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HealthCareSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\migrations\\20260309152522_healthcareinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\migrations\\20260309152522_healthcareinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\dbcontext\\healthcaredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\dbcontext\\healthcaredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|d:\\healthcaresolution\\healthcare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17435012-66B7-40EA-8950-6DDA032E79BC}|HealthCare\\HealthCare.csproj|solutionrelative:healthcare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260309152522_HealthCareInit.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\Migrations\\20260309152522_HealthCareInit.cs",
+              "RelativeDocumentMoniker": "HealthCare\\Migrations\\20260309152522_HealthCareInit.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\Migrations\\20260309152522_HealthCareInit.cs",
+              "RelativeToolTip": "HealthCare\\Migrations\\20260309152522_HealthCareInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:25:22.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HealthCareDbContext.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\DbContext\\HealthCareDbContext.cs",
+              "RelativeDocumentMoniker": "HealthCare\\DbContext\\HealthCareDbContext.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\DbContext\\HealthCareDbContext.cs",
+              "RelativeToolTip": "HealthCare\\DbContext\\HealthCareDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:06:37.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "HealthCare\\Models\\Appointment.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\Models\\Appointment.cs",
+              "RelativeToolTip": "HealthCare\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:02:12.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "HealthCare\\Models\\Doctor.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\Models\\Doctor.cs",
+              "RelativeToolTip": "HealthCare\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:00:24.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "HealthCare\\Models\\Patient.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\Models\\Patient.cs",
+              "RelativeToolTip": "HealthCare\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:56:31.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HealthCareSolution\\HealthCare\\Program.cs",
+              "RelativeDocumentMoniker": "HealthCare\\Program.cs",
+              "ToolTip": "D:\\HealthCareSolution\\HealthCare\\Program.cs",
+              "RelativeToolTip": "HealthCare\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:55:41.85Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
